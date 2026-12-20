@@ -118,6 +118,15 @@ const Resume = () => {
                                 >
                                     GitHub
                                 </a>
+                                {" | "}
+                                <a
+                                    href="https://taskflow-ten-umber.vercel.app/login"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="underline hover:text-[#2b6cb0]"
+                                >
+                                    Live Demo
+                                </a>
                             </div>
                         </div>
                         <ul className="list-disc list-outside ml-5 text-sm text-gray-800 space-y-1">
