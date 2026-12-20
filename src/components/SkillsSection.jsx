@@ -4,27 +4,27 @@ export const SkillsSection = () => {
   const skillCategories = [
     {
       title: "Languages",
-      skills: ["C++", "Java", "Python", "JavaScript"]
+      skills: ["C++", "Python", "Java", "JavaScript", "TypeScript"]
     },
     {
       title: "Frontend",
-      skills: ["HTML", "CSS", "JavaScript", "React"]
+      skills: ["React.js", "Next.js"]
     },
     {
       title: "Backend",
-      skills: ["Node.js", "Express.js"]
+      skills: ["Node.js", "Express.js", "FastAPI"]
     },
     {
-      title: "Database",
-      skills: ["MySQL", "MongoDB"]
+      title: "Databases & Caching",
+      skills: ["MongoDB", "MySQL", "Firebase", "PostgreSQL", "Redis"]
     },
     {
-      title: "Tools",
-      skills: ["Git", "GitHub", "VS Code", "Figma"]
+      title: "Tools & DevOps",
+      skills: ["Docker", "Git", "GitHub"]
     },
     {
-      title: "Currently Exploring",
-      skills: ["Docker", "Kubernetes", "Terraform", "Cloud"]
+      title: "Core Subjects",
+      skills: ["Data Structures & Algorithms", "Operating Systems", "DBMS"]
     }
   ];
 

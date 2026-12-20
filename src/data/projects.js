@@ -1,133 +1,35 @@
 export const projects = [
   {
-    id: 'aiforge',
-    title: 'AIForge — Production AI Knowledge & RAG Platform',
-    description: 'A production-style RAG platform for uploading documents, searching private knowledge bases, and generating context-aware AI responses with source citations.',
-    longDescription: 'AIForge is a production-oriented AI knowledge platform that enables users to upload documents (PDF, DOCX, TXT, CSV) and interact with their private knowledge base using Retrieval-Augmented Generation (RAG), semantic vector search, and LLM-powered responses with verifiable source citations.',
-    image: '/images/aiforge.jpg',
-    screenshots: [
-      '/images/aiforge.jpg'
-    ],
-    tech: ['Python', 'FastAPI', 'Next.js', 'TypeScript', 'Qdrant', 'PostgreSQL', 'Redis', 'Docker', 'RAG'],
-    status: 'In Production',
-    techDetails: [
-      { name: 'FastAPI Backend', description: 'Orchestrates document chunking, embeddings, and RAG pipelines.', icon: 'Server' },
-      { name: 'Qdrant Vector DB', description: 'Enables high-performance vector similarity & hybrid search.', icon: 'Database' },
-      { name: 'Next.js & Streaming', description: 'Delivers real-time streaming ChatGPT-style AI responses with source citations.', icon: 'Layout' },
-    ],
-    github: 'https://github.com/sarthaktajane07/Alforge',
-    live: '#',
-    featured: true,
-    category: 'AI Engineering & Full Stack',
-    duration: '2024 - Present',
-    role: 'AI & Full-Stack Architect',
-    overview: 'AIForge transforms unstructured user documents into a searchable, vector-indexed knowledge base. By combining hybrid retrieval with LLMs, it delivers grounded, factual answers with transparent source citations.',
-    problem: 'Standard LLMs suffer from hallucinations and lack knowledge of private corporate or personal documents.',
-    solution: 'Engineered a modular RAG pipeline that retrieves top-k relevant document chunks from Qdrant before sending context to the LLM.',
-    challenges: [
-      'Managing high-throughput document extraction and chunking across diverse file formats (PDF, DOCX, CSV).',
-      'Implementing hybrid search (combining dense vector similarity with sparse keyword BM25) and reranking for high precision.',
-      'Streaming real-time token responses from LLM APIs while tracking citation offsets.'
-    ],
-    technicalDecisions: [
-      'Selected Qdrant for vector storage due to its native filtering and high-performance Rust core.',
-      'Used Redis for API rate limiting, background tasks, and caching frequent queries.',
-      'Designed Docker Compose infrastructure for consistent multi-container orchestration.'
-    ],
-    learned: [
-      'Mastered end-to-end RAG architecture design, vector indexing, and embedding strategies.',
-      'Implemented RAG evaluation metrics (retrieval accuracy, context relevance, faithfulness, latency).'
-    ],
-    futureImprovements: [
-      'Add multi-modal document parsing for tables and diagrams.',
-      'Implement fine-tuned custom reranker models.'
-    ],
-    solutions: [
-      'Built parallel background workers in FastAPI for document parsing.',
-      'Combined Qdrant vector search with a custom cross-encoder reranking stage.'
-    ],
-    results: [
-      { metric: 'Search Quality', value: 'Hybrid + Rerank' },
-      { metric: 'Response Style', value: 'Real-time Streaming' },
-      { metric: 'Vector Store', value: 'Qdrant' }
-    ],
-  },
-  {
-    id: 'coinzilla',
-    title: 'CoinZilla — Cryptocurrency Analytics Platform',
-    description: 'A cryptocurrency analytics platform for monitoring market prices, analyzing cryptocurrency performance, and tracking portfolio data through a centralized dashboard.',
-    longDescription: 'CoinZilla is a comprehensive cryptocurrency analytics platform that allows users to monitor real-time market prices, track the performance of top cryptocurrencies, and manage portfolio metrics. Built with a responsive, modern UI, the application leverages external APIs to fetch live market data and renders interactive charts to visualize performance trends.',
-    image: 'https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=800&h=600&fit=crop',
-    screenshots: [
-      'https://images.unsplash.com/photo-1621416894569-0f39ed31d247?w=1200&h=800&fit=crop'
-    ],
-    tech: ['React', 'JavaScript', 'API', 'CSS'],
-    status: 'In Production',
-    techDetails: [
-      { name: 'React.js & Tailwind', description: 'Built a responsive, component-based dashboard interface.', icon: 'Layout' },
-      { name: 'Data Visualization', description: 'Integrated Chart.js to render complex market data and trends.', icon: 'Activity' },
-      { name: 'API Integration', description: 'Consumed third-party cryptocurrency APIs for real-time pricing.', icon: 'Server' }
-    ],
-    github: 'https://github.com/sarthaktajane07/Coinzilla-clone',
-    live: '#',
-    featured: true,
-    category: 'Full Stack',
-    duration: '2023 - Present',
-    role: 'Frontend Architect',
-    overview: 'CoinZilla was created to provide crypto enthusiasts with a clean, distraction-free environment to analyze market trends. The goal was to build a performant dashboard that handles high-frequency data updates gracefully.',
-    problem: 'Cryptocurrency market data is fragmented across multiple exchanges, making it difficult for traders to monitor trends without juggling several complex browser tabs.',
-    solution: 'Engineered a unified analytics platform that aggregates real-time price feeds into a singular, responsive dashboard with intuitive charting tools.',
-    challenges: [
-      'Handling high-frequency real-time data without causing UI lag.',
-      'Structuring the dashboard layout to display dense financial data clearly on mobile devices.'
-    ],
-    technicalDecisions: [
-      'Selected React with modular component architecture to isolate state re-renders to chart elements.',
-      'Used REST API polling with request cancellation to minimize network overhead.'
-    ],
-    learned: [
-      'Gained deep understanding of asynchronous data fetching and API rate-limiting strategies.',
-      'Mastered dynamic canvas rendering for financial charts.'
-    ],
-    futureImprovements: [
-      'Integrate WebSocket connections for sub-second real-time streaming updates.',
-      'Add user authentication and personalized portfolio persistence.'
-    ],
-    solutions: [
-      'Implemented optimized React state management and useMemo hooks to prevent unnecessary re-renders.',
-      'Designed a responsive CSS Grid layout that reorganizes complex tables into expandable cards on small screens.'
-    ],
-    results: [
-      { metric: 'Architecture', value: 'Component-Driven' },
-      { metric: 'Data Flow', value: 'REST API' }
-    ],
-  },
-  {
     id: 'dineflow',
-    title: 'DineFlow — Restaurant Management System',
-    description: 'A role-based restaurant table management system built with the MERN stack.',
-    longDescription: 'DineFlow is a comprehensive restaurant management solution designed to streamline table reservations and order management. It features a role-based access control system for administrators, staff, and customers. The backend leverages Node.js and Express.js for robust API handling, while MongoDB ensures efficient data storage.',
+    title: 'DineFlow — Restaurant Table Management System',
+    description: 'Designed and developed a role-based restaurant management system with REST APIs using Node.js and Express.js, MongoDB for data storage, and a responsive React.js frontend.',
+    longDescription: 'DineFlow is a role-based restaurant management system designed to streamline table reservations and order management. It features REST APIs built with Node.js and Express.js, MongoDB for efficient data storage, and a responsive frontend using React.js.',
     image: 'https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800&h=600&fit=crop',
     screenshots: [
       'https://images.unsplash.com/photo-1552566626-52f8b828add9?w=1200&h=800&fit=crop',
       'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&h=800&fit=crop',
     ],
-    tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js'],
+    tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
     status: 'Completed',
     techDetails: [
-      { name: 'Node.js & Express', description: 'Built RESTful APIs to handle reservation logic and user management.', icon: 'Server' },
-      { name: 'MongoDB', description: 'Used for storing user roles, table statuses, and booking history.', icon: 'Database' },
-      { name: 'React.js', description: 'Created a dynamic and responsive UI for real-time table updates.', icon: 'Boxes' },
+      { name: 'React.js Frontend', description: 'Responsive user interface for real-time table updates and reservations.', icon: 'Layout' },
+      { name: 'Node.js & Express API', description: 'Role-based RESTful APIs handling reservation logic and user management.', icon: 'Server' },
+      { name: 'MongoDB', description: 'Efficient data storage for user roles, table statuses, and booking history.', icon: 'Database' },
     ],
+    architecture: {
+      client: 'React.js Client',
+      backend: 'Node.js / Express API',
+      database: 'MongoDB',
+    },
     github: 'https://github.com/sarthaktajane07/DineFlow',
     live: 'https://dineflowapp.vercel.app/',
     featured: true,
-    category: 'Full Stack',
+    category: 'Full Stack (MERN)',
     duration: 'Academic Project',
     role: 'Full-Stack Developer',
     overview: 'DineFlow streamlines table reservations and staff coordination in modern dining environments.',
     problem: 'Manual table assignment and paper ordering cause delays during peak restaurant hours.',
-    solution: 'Automated role-based reservation platform with real-time status updates.',
+    solution: 'Automated role-based reservation platform with REST APIs and real-time table status updates.',
     challenges: [
       'Implementing secure role-based access control (RBAC).',
       'Managing real-time status updates for restaurant tables.',
@@ -142,41 +44,89 @@ export const projects = [
     ],
   },
   {
-    id: 'financial-fraud-detection',
-    title: 'Financial Fraud Detection System',
-    description: 'Logic-based system to analyze financial transactions and detect fraud patterns.',
-    longDescription: 'This project focuses on the logical analysis of financial transaction data to identify potential fraud. By implementing logic based on Data Structures and Algorithms (such as hash maps and sorting), the system detects patterns like duplicate entries and abnormal transaction frequencies.',
-    image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&h=600&fit=crop',
+    id: 'taskflow',
+    title: 'TaskFlow – Team Task & Project Management App',
+    description: 'A full-stack team task and project management app (mini Jira/Trello) where users register, create projects, invite teammates, and move tasks across a Kanban board with comments and activity logs.',
+    longDescription: 'TaskFlow is a full-stack team task and project management application built with React, Vite, Node.js, Express, PostgreSQL, and Prisma ORM. Users can register and authenticate with JWT + bcrypt, create projects with role-based access (ADMIN/members), invite teammates by email, manage tasks across a Kanban board, filter/search/paginate tasks, add comments, and track activity logs.',
+    image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=800&h=600&fit=crop',
     screenshots: [
-      'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=800&fit=crop',
+      'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=1200&h=800&fit=crop',
     ],
-    tech: ['JavaScript', 'HTML5', 'CSS3', 'DSA Algorithms'],
+    tech: ['React.js', 'Node.js', 'Express.js', 'PostgreSQL', 'Prisma', 'Docker', 'JWT'],
     status: 'Completed',
     techDetails: [
-      { name: 'JavaScript', description: 'Implemented core fraud detection logic using arrays and hash maps.', icon: 'FileCode2' },
-      { name: 'DSA Algorithm', description: 'Utilized sorting and searching to identify duplicate and irregular transactions.', icon: 'Brain' },
-      { name: 'HTML/CSS', description: 'Built an interactive dashboard to display analysis results.', icon: 'Layout' },
+      { name: 'React + Vite Frontend', description: 'Kanban board UI built with React, Vite, React Router, and Axios.', icon: 'Layout' },
+      { name: 'Express REST API', description: 'JWT + bcrypt authentication, Zod validation, Helmet security headers, and rate limiting.', icon: 'Server' },
+      { name: 'PostgreSQL & Prisma ORM', description: 'Relational schema for users, projects, memberships, tasks, comments, and activity logs.', icon: 'Database' },
     ],
-    github: 'https://github.com/sarthaktajane07/Financial_fraud_Detecto',
+    architecture: {
+      client: 'React + Vite Client',
+      backend: 'Node.js / Express API',
+      database: 'PostgreSQL (Prisma)',
+    },
+    github: 'https://github.com/sarthaktajane07/TASKFLOW',
     live: '#',
     featured: true,
-    category: 'Algorithms',
+    category: 'Full Stack Web Platform',
     duration: 'Project',
-    role: 'Developer',
-    overview: 'A logical detection engine for identifying irregular transaction patterns.',
-    problem: 'Unusual or duplicate transactions go unnoticed in high-volume logging systems.',
-    solution: 'Developed hash-map lookup logic to flag anomalous transactions in O(1) time complexity.',
+    role: 'Full-Stack Developer',
+    overview: 'TaskFlow enables teams to organize work in shared projects, assign tasks across a Kanban board, collaborate through comments, and maintain an audit trail of task updates.',
+    problem: 'Small teams need a structured, role-aware way to coordinate projects, invite members, and track task changes without heavy enterprise tooling.',
+    solution: 'Built a full-stack Kanban platform with Express REST APIs, Zod request validation, JWT + bcrypt auth, Helmet + rate limiting, and PostgreSQL managed via Prisma and Docker Compose.',
     challenges: [
-      'Processing diverse transaction patterns efficiently.',
-      'Visualizing complex data states in a user-friendly manner.',
+      'Enforcing role-based permissions so only project admins can invite members or delete tasks.',
+      'Tracking task change history and comments cleanly alongside search, filtering, and pagination.',
     ],
-    solutions: [
-      'Applied hash maps for O(1) lookups of transaction IDs.',
-      'Created a color-coded UI to distinguish between safe and flagged transactions.',
+    technicalDecisions: [
+      'Used Prisma ORM with PostgreSQL and Docker Compose for reproducible local database setup.',
+      'Secured API endpoints with JWT + bcrypt authentication, Zod validation, Helmet, and rate limiting.',
     ],
     results: [
-      { metric: 'Lookup Time', value: 'O(1) Hash Map' },
-      { metric: 'Pattern Match', value: 'Algorithmic' },
+      { metric: 'Database', value: 'PostgreSQL + Prisma' },
+      { metric: 'Security', value: 'JWT, Zod & Helmet' },
+    ],
+  },
+  {
+    id: 'careerforge-ai',
+    title: 'CareerForge AI – Career Readiness Platform',
+    description: 'A career readiness platform built with React, Node.js, Express.js, and SQLite featuring JWT auth, RBAC, resume/ATS analyzer, skill-gap analysis, Career Twin simulator, leaderboard, and voice mock interviews.',
+    longDescription: 'CareerForge AI is a comprehensive career readiness platform built with React, Node.js, Express.js, and SQLite, secured with JWT authentication and role-based access control. It includes a resume/ATS analyzer, skill-gap analysis, Career Twin simulator, skill-test leaderboard, and voice mock interview powered by a weighted readiness score across student and admin dashboards on a normalized 20+ table schema.',
+    image: '/images/careerforge.svg',
+    screenshots: [
+      '/images/careerforge.svg',
+    ],
+    tech: ['React.js', 'Node.js', 'Express.js', 'SQLite', 'JWT'],
+    status: 'Completed',
+    techDetails: [
+      { name: 'React.js Dashboards', description: 'Student and admin dashboards featuring readiness scores, leaderboards, and simulators.', icon: 'Layout' },
+      { name: 'Node.js, Express & JWT', description: 'Secure REST APIs with JWT authentication and role-based access control.', icon: 'Server' },
+      { name: 'Normalized SQLite Schema', description: '20+ table relational schema powering ATS analysis, skill gaps, and mock interviews.', icon: 'Database' },
+    ],
+    architecture: {
+      client: 'React.js Dashboards',
+      backend: 'Node.js / Express + JWT',
+      database: 'SQLite (20+ Tables)',
+    },
+    github: '#',
+    live: '#',
+    featured: true,
+    category: 'Full Stack Web Platform',
+    duration: 'Project',
+    role: 'Full-Stack Developer',
+    overview: 'CareerForge AI unifies resume/ATS analysis, skill-gap tracking, career simulation, competitive skill-test leaderboards, and voice mock interviews into a single readiness platform.',
+    problem: 'Students juggle separate tools to review resumes, identify missing skills, practice interviews, and measure overall placement readiness.',
+    solution: 'Engineered a unified platform with JWT auth, RBAC, and a weighted readiness score backed by a normalized 20+ table SQLite database.',
+    challenges: [
+      'Designing a normalized relational schema spanning 20+ tables for assessments, resumes, interviews, and dashboards.',
+      'Combining multiple readiness signals into a consistent weighted score for both student and admin views.',
+    ],
+    technicalDecisions: [
+      'Used JWT authentication with role-based access control to separate student and admin capabilities.',
+      'Modeled a normalized 20+ table SQLite schema to cleanly track skill gaps, test results, and interview sessions.',
+    ],
+    results: [
+      { metric: 'Database Schema', value: '20+ Tables (SQLite)' },
+      { metric: 'Auth', value: 'JWT + RBAC' },
     ],
   },
 ];

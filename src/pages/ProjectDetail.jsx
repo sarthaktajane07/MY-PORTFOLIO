@@ -33,8 +33,6 @@ const ProjectDetail = () => {
     );
   }
 
-  const isAIForge = project.id === 'aiforge';
-
   return (
     <>
       <Helmet>
@@ -127,41 +125,6 @@ const ProjectDetail = () => {
                   </p>
                 </section>
 
-                {/* AIForge Special: RAG Pipeline Data Flow */}
-                {isAIForge && (
-                  <section className="bg-card border border-border rounded-xl p-6 shadow-sm">
-                    <h2 className="text-xl font-bold text-foreground mb-4 flex items-center gap-2">
-                      <Cpu className="w-5 h-5 text-[#0C8C7E] dark:text-[#14B8A6]" />
-                      RAG Pipeline & Document Flow
-                    </h2>
-                    
-                    <div className="bg-secondary/60 border border-border rounded-lg p-5 my-4 space-y-3 font-mono text-xs text-foreground">
-                      <div className="flex flex-wrap items-center justify-between gap-2 p-2 bg-card rounded border border-border">
-                        <span className="font-bold text-[#0C8C7E] dark:text-[#14B8A6]">1. User Upload</span>
-                        <span className="text-muted-foreground">PDF / DOCX / TXT / CSV</span>
-                      </div>
-                      <div className="text-center text-muted-foreground text-[10px]">↓ Parsing & Text Extraction</div>
-                      
-                      <div className="flex flex-wrap items-center justify-between gap-2 p-2 bg-card rounded border border-border">
-                        <span className="font-bold text-[#0C8C7E] dark:text-[#14B8A6]">2. Intelligent Chunking</span>
-                        <span className="text-muted-foreground">Recursive Overlapping Windows</span>
-                      </div>
-                      <div className="text-center text-muted-foreground text-[10px]">↓ Vector Embedding Generation</div>
-                      
-                      <div className="flex flex-wrap items-center justify-between gap-2 p-2 bg-card rounded border border-border">
-                        <span className="font-bold text-[#0C8C7E] dark:text-[#14B8A6]">3. Qdrant Vector Indexing</span>
-                        <span className="text-muted-foreground">Dense Vector Similarity Store</span>
-                      </div>
-                      <div className="text-center text-muted-foreground text-[10px]">↓ Hybrid Search + Reranker</div>
-                      
-                      <div className="flex flex-wrap items-center justify-between gap-2 p-2 bg-card rounded border border-border">
-                        <span className="font-bold text-[#0C8C7E] dark:text-[#14B8A6]">4. Grounded LLM Response</span>
-                        <span className="text-muted-foreground">Streaming Tokens + Source Citations</span>
-                      </div>
-                    </div>
-                  </section>
-                )}
-
                 {/* Problem & Solution Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="bg-card border border-border rounded-xl p-6 shadow-sm">
@@ -196,55 +159,23 @@ const ProjectDetail = () => {
                     <div className="flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
                       <div className="flex items-center gap-2 bg-card px-3 py-2 rounded border border-border text-xs font-semibold text-foreground shadow-xs">
                         <Globe className="w-4 h-4 text-[#0C8C7E] dark:text-[#14B8A6]" />
-                        <span>Next.js Client</span>
+                        <span>{project.architecture?.client || 'Web Client'}</span>
                       </div>
-                      <span className="text-xs text-muted-foreground font-mono">↓ REST / Stream</span>
+                      <span className="text-xs text-muted-foreground font-mono">↓ REST API</span>
                       
                       <div className="flex items-center gap-2 bg-card px-3 py-2 rounded border border-border text-xs font-semibold text-foreground shadow-xs">
                         <Server className="w-4 h-4 text-[#0C8C7E] dark:text-[#14B8A6]" />
-                        <span>FastAPI Backend</span>
+                        <span>{project.architecture?.backend || 'Backend Server'}</span>
                       </div>
                       <span className="text-xs text-muted-foreground font-mono">↓ Queries</span>
                       
                       <div className="flex items-center gap-2 bg-card px-3 py-2 rounded border border-border text-xs font-semibold text-foreground shadow-xs">
                         <Database className="w-4 h-4 text-[#0C8C7E] dark:text-[#14B8A6]" />
-                        <span>Qdrant / Postgres</span>
+                        <span>{project.architecture?.database || 'Database'}</span>
                       </div>
                     </div>
                   </div>
                 </section>
-
-                {/* AIForge Features Grid */}
-                {isAIForge && (
-                  <section className="space-y-4">
-                    <h2 className="text-xl font-bold text-foreground mb-4">Key Engineering Features</h2>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      <div className="bg-card border border-border rounded-xl p-5 shadow-sm space-y-2">
-                        <FileText className="w-5 h-5 text-[#0C8C7E] dark:text-[#14B8A6]" />
-                        <h3 className="font-bold text-foreground text-sm">Document Intelligence</h3>
-                        <p className="text-xs text-muted-foreground">Processes PDF, DOCX, TXT, and CSV files into structured chunked embeddings.</p>
-                      </div>
-
-                      <div className="bg-card border border-border rounded-xl p-5 shadow-sm space-y-2">
-                        <Search className="w-5 h-5 text-[#0C8C7E] dark:text-[#14B8A6]" />
-                        <h3 className="font-bold text-foreground text-sm">Hybrid Vector Search</h3>
-                        <p className="text-xs text-muted-foreground">Combines dense Qdrant vector similarity with sparse keyword matching & cross-encoder reranking.</p>
-                      </div>
-
-                      <div className="bg-card border border-border rounded-xl p-5 shadow-sm space-y-2">
-                        <Zap className="w-5 h-5 text-[#0C8C7E] dark:text-[#14B8A6]" />
-                        <h3 className="font-bold text-foreground text-sm">Streaming Responses</h3>
-                        <p className="text-xs text-muted-foreground">Token-by-token real-time SSE streaming for a responsive ChatGPT-style UX.</p>
-                      </div>
-
-                      <div className="bg-card border border-border rounded-xl p-5 shadow-sm space-y-2">
-                        <Lock className="w-5 h-5 text-[#0C8C7E] dark:text-[#14B8A6]" />
-                        <h3 className="font-bold text-foreground text-sm">Security & Rate Limiting</h3>
-                        <p className="text-xs text-muted-foreground">Redis-backed rate limiting, JWT authentication, and document access controls.</p>
-                      </div>
-                    </div>
-                  </section>
-                )}
 
                 {/* Technical Challenges & Decisions */}
                 {(project.challenges?.length > 0 || project.technicalDecisions?.length > 0) && (

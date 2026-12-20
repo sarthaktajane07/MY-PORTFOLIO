@@ -8,7 +8,7 @@ const Resume = () => {
     }, []);
 
     return (
-        <div className="min-h-screen bg-white text-black p-8 md:p-16 print:p-0">
+        <div className="min-h-screen bg-white text-gray-900 p-8 md:p-14 print:p-0">
             {/* Print Controls */}
             <div className="max-w-[210mm] mx-auto mb-8 flex justify-end gap-4 print:hidden">
                 <Button onClick={() => window.print()}>
@@ -18,138 +18,172 @@ const Resume = () => {
             </div>
 
             {/* Resume Content - A4 Width */}
-            <div className="max-w-[210mm] mx-auto bg-white print:max-w-none">
+            <div className="max-w-[210mm] mx-auto bg-white print:max-w-none leading-snug">
 
                 {/* Header */}
-                <header className="border-b-2 border-gray-800 pb-4 mb-6">
-                    <h1 className="text-4xl font-bold uppercase tracking-wide mb-2">Sarthak Sunil Tajane</h1>
-                    <p className="text-xl font-medium mb-2">Aspiring Full-Stack Developer | AI Engineer & MLOps Enthusiast | CSE Student</p>
-                    <div className="flex flex-wrap gap-4 text-sm text-gray-600">
-                        <span>📍 Navi Mumbai, India</span>
-                        <span>📧 7522sarthaksuniltajane@gmail.com</span>
-                        <span>🔗 <a href="https://www.linkedin.com/in/sarthak-tajane-a3a05a312/" target="_blank" rel="noopener noreferrer" className="hover:underline">LinkedIn</a></span>
-                        <span>🐙 <a href="https://github.com/sarthaktajane07" target="_blank" rel="noopener noreferrer" className="hover:underline">GitHub</a></span>
-                    </div>
+                <header className="text-center pb-5 mb-6">
+                    <h1 className="text-3xl font-bold uppercase tracking-wide text-[#2b6cb0] mb-1">
+                        Sarthak Sunil Tajane
+                    </h1>
+                    <p className="text-sm font-bold text-gray-900 mb-1">
+                        Full-Stack Development | Software Developer
+                    </p>
+                    <p className="text-sm text-gray-600 mb-1">
+                        Navi Mumbai, India | +91 9766156152 |{" "}
+                        <a href="mailto:sarthaktajane07@gmail.com" className="hover:underline">
+                            sarthaktajane07@gmail.com
+                        </a>
+                    </p>
+                    <p className="text-sm text-gray-600">
+                        <a href="/" className="underline hover:text-[#2b6cb0]">Portfolio</a>
+                        {" | "}
+                        <a
+                            href="https://www.linkedin.com/in/sarthak-tajane-a3a05a312/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline hover:text-[#2b6cb0]"
+                        >
+                            LinkedIn
+                        </a>
+                        {" | "}
+                        <a
+                            href="https://github.com/sarthaktajane07"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline hover:text-[#2b6cb0]"
+                        >
+                            GitHub
+                        </a>
+                    </p>
                 </header>
 
                 {/* Summary */}
                 <section className="mb-6">
-                    <h2 className="text-lg font-bold uppercase border-b border-gray-300 mb-3">Career Objective</h2>
-                    <p className="text-sm leading-relaxed text-justify">
-                        Motivated Information Technology student with hands-on experience in full-stack web development and a strong foundation in programming and data structures. Skilled in building user-facing interfaces and backend APIs using modern web technologies, with growing expertise in AI Engineering and MLOps through applied RAG and LLM-based projects. Seeking internship and entry-level opportunities to apply technical skills and grow as a professional software and AI engineer.
+                    <h2 className="text-sm font-bold uppercase tracking-wide text-[#2b6cb0] border-b border-[#2b6cb0] pb-1 mb-2.5">
+                        Summary
+                    </h2>
+                    <p className="text-sm leading-relaxed text-gray-800">
+                        Motivated Information Technology student and aspiring Full-Stack Web Developer with hands-on experience building responsive user interfaces, REST APIs, and database-driven web applications using the MERN stack. Seeking internship and entry-level Full-Stack Developer opportunities to apply technical skills and grow as a professional developer.
                     </p>
                 </section>
 
-                {/* Education */}
+                {/* Projects */}
                 <section className="mb-6">
-                    <h2 className="text-lg font-bold uppercase border-b border-gray-300 mb-3">Education</h2>
-                    <div className="mb-3">
-                        <div className="flex justify-between items-baseline mb-1">
-                            <h3 className="font-bold">Bachelor of Technology - Information Technology</h3>
-                            <span className="text-sm font-medium">2024 – 2028</span>
+                    <h2 className="text-sm font-bold uppercase tracking-wide text-[#2b6cb0] border-b border-[#2b6cb0] pb-1 mb-3">
+                        Projects
+                    </h2>
+
+                    <div className="mb-4">
+                        <div className="flex flex-wrap justify-between items-baseline gap-2 mb-1">
+                            <h3 className="text-sm font-bold text-[#2b6cb0]">
+                                DineFlow - Restaurant Table Management System
+                            </h3>
+                            <div className="text-sm text-gray-600 flex-shrink-0">
+                                <a
+                                    href="https://github.com/sarthaktajane07/DineFlow"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="underline hover:text-[#2b6cb0]"
+                                >
+                                    GitHub
+                                </a>
+                                {" | "}
+                                <a
+                                    href="https://dineflowapp.vercel.app/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="underline hover:text-[#2b6cb0]"
+                                >
+                                    Live Demo
+                                </a>
+                            </div>
                         </div>
-                        <div className="flex justify-between items-baseline">
-                            <p className="italic">ITM Skills University</p>
+                        <ul className="list-disc list-outside ml-5 text-sm text-gray-800 space-y-1">
+                            <li>Designed and developed a role-based restaurant management system with REST APIs using Node.js and Express.js.</li>
+                            <li>Used MongoDB for efficient data storage and built a responsive frontend using React.js.</li>
+                        </ul>
+                    </div>
+
+                    <div className="mb-4">
+                        <div className="flex flex-wrap justify-between items-baseline gap-2 mb-1">
+                            <h3 className="text-sm font-bold text-[#2b6cb0]">
+                                TaskFlow – Team Task &amp; Project Management App
+                            </h3>
+                            <div className="text-sm text-gray-600 flex-shrink-0">
+                                <a
+                                    href="https://github.com/sarthaktajane07/TASKFLOW"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="underline hover:text-[#2b6cb0]"
+                                >
+                                    GitHub
+                                </a>
+                            </div>
                         </div>
+                        <ul className="list-disc list-outside ml-5 text-sm text-gray-800 space-y-1">
+                            <li>Built a full-stack team task and project management app (React, Vite, Node.js, Express, PostgreSQL, Prisma ORM) with Kanban boards, member invitations, comments, and activity logs.</li>
+                            <li>Implemented JWT + bcrypt authentication, role-based access control, Zod validation, Helmet security headers, and rate limiting with Docker Compose for PostgreSQL.</li>
+                        </ul>
+                    </div>
+
+                    <div className="mb-2">
+                        <div className="flex flex-wrap justify-between items-baseline gap-2 mb-1">
+                            <h3 className="text-sm font-bold text-[#2b6cb0]">
+                                CareerForge AI – Career Readiness Platform
+                            </h3>
+                            <div className="text-sm text-gray-600 flex-shrink-0">
+                                <a
+                                    href="https://github.com/sarthaktajane07"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="underline hover:text-[#2b6cb0]"
+                                >
+                                    GitHub
+                                </a>
+                                {" | "}
+                                <span className="underline text-gray-400">Live Demo</span>
+                            </div>
+                        </div>
+                        <ul className="list-disc list-outside ml-5 text-sm text-gray-800 space-y-1">
+                            <li>Built a frontend platform (React, Node.js, Express.js, SQLite) with JWT authentication and role-based access control.</li>
+                            <li>Built resume/ATS analyzer, skill-gap analysis, Career Twin simulator, skill-test leaderboard, and voice mock interview.</li>
+                            <li>Designed a weighted readiness score powering student and admin dashboards on a normalized 20+ table schema.</li>
+                        </ul>
                     </div>
                 </section>
 
                 {/* Skills */}
                 <section className="mb-6">
-                    <h2 className="text-lg font-bold uppercase border-b border-gray-300 mb-3">Technical Skills</h2>
-                    <div className="grid grid-cols-1 gap-2 text-sm">
+                    <h2 className="text-sm font-bold uppercase tracking-wide text-[#2b6cb0] border-b border-[#2b6cb0] pb-1 mb-2.5">
+                        Skills
+                    </h2>
+                    <div className="grid grid-cols-1 gap-1.5 text-sm text-gray-800">
                         <div className="flex gap-2">
-                            <span className="font-bold w-36 flex-shrink-0">Languages:</span>
-                            <span>C++, Python, Java, JavaScript</span>
+                            <span className="font-bold text-gray-900 w-32 flex-shrink-0">Languages:</span>
+                            <span>C++, Python, Java, JavaScript, TypeScript</span>
                         </div>
                         <div className="flex gap-2">
-                            <span className="font-bold w-36 flex-shrink-0">Frontend:</span>
-                            <span>HTML5, CSS3, JavaScript, React.js, Next.js</span>
+                            <span className="font-bold text-gray-900 w-32 flex-shrink-0">Technologies:</span>
+                            <span>React.js, Next.js, Node.js, Express.js, FastAPI, MongoDB, MySQL, Firebase, PostgreSQL, Redis, Docker, Git, GitHub</span>
                         </div>
                         <div className="flex gap-2">
-                            <span className="font-bold w-36 flex-shrink-0">Backend:</span>
-                            <span>Node.js, Express.js, Python, FastAPI</span>
-                        </div>
-                        <div className="flex gap-2">
-                            <span className="font-bold w-36 flex-shrink-0">Databases:</span>
-                            <span>MongoDB, MySQL, Firebase, PostgreSQL</span>
-                        </div>
-                        <div className="flex gap-2">
-                            <span className="font-bold w-36 flex-shrink-0">AI / ML Tools:</span>
-                            <span>RAG Pipelines, LLM APIs</span>
-                        </div>
-                        <div className="flex gap-2">
-                            <span className="font-bold w-36 flex-shrink-0">Tools:</span>
-                            <span>Git, GitHub, VS Code, Postman, Docker, CI/CD</span>
-                        </div>
-                        <div className="flex gap-2">
-                            <span className="font-bold w-36 flex-shrink-0">Core Subjects:</span>
-                            <span>Data Structures & Algorithms, Operating Systems, DBMS</span>
+                            <span className="font-bold text-gray-900 w-32 flex-shrink-0">Core Subjects:</span>
+                            <span>Data Structures &amp; Algorithms, Operating Systems, DBMS</span>
                         </div>
                     </div>
                 </section>
 
-                {/* Projects */}
-                <section className="mb-6">
-                    <h2 className="text-lg font-bold uppercase border-b border-gray-300 mb-3">Projects</h2>
-
-                    <div className="mb-4">
-                        <div className="flex justify-between items-baseline mb-1">
-                            <h3 className="font-bold">AIForge — Production AI Knowledge Platform</h3>
-                            <div className="text-sm">
-                                <a href="https://github.com/sarthaktajane07/Alforge" className="text-blue-800 hover:underline mr-3">GitHub</a>
-                            </div>
-                        </div>
-                        <p className="text-sm italic mb-1">RAG-based AI Platform | Python, FastAPI, Next.js, TypeScript, PostgreSQL, Qdrant, Redis, Docker</p>
-                        <ul className="list-disc list-inside text-sm text-gray-700 pl-2">
-                            <li>Built a production-oriented RAG platform enabling users to upload documents and query a private knowledge base using semantic search and LLM-powered responses with source citations.</li>
-                            <li>Designed a full RAG pipeline covering document upload, intelligent chunking, embedding generation, and vector search using Qdrant.</li>
-                            <li>Implemented semantic and hybrid search with LLM-powered chat, streaming AI responses, and persistent conversation history.</li>
-                            <li>Developed document processing support for PDF, DOCX, TXT, and CSV formats with user authentication and document management.</li>
-                            <li>Added rate limiting, error handling, and AI/RAG evaluation; containerized the environment with Docker and set up a CI/CD pipeline for automated builds and deployment.</li>
-                        </ul>
-                    </div>
-
-                    <div className="mb-4">
-                        <div className="flex justify-between items-baseline mb-1">
-                            <h3 className="font-bold">DineFlow — Restaurant Table Management System</h3>
-                            <div className="text-sm">
-                                <a href="https://github.com/sarthaktajane07/DineFlow" className="text-blue-800 hover:underline mr-3">GitHub</a>
-                                <a href="https://dineflowapp.vercel.app/" className="text-blue-800 hover:underline">Live Demo</a>
-                            </div>
-                        </div>
-                        <p className="text-sm italic mb-1">MERN-based Academic Project</p>
-                        <ul className="list-disc list-inside text-sm text-gray-700 pl-2">
-                            <li>Designed and developed a role-based restaurant management system.</li>
-                            <li>Implemented backend REST APIs using Node.js & Express.js.</li>
-                            <li>Used MongoDB for efficient data storage and handling.</li>
-                            <li>Built responsive frontend using React.js.</li>
-                        </ul>
-                    </div>
-
-                    <div className="mb-4">
-                        <div className="flex justify-between items-baseline mb-1">
-                            <h3 className="font-bold">Coinzilla — Crypto Trading App (UI Prototype)</h3>
-                            <a href="https://github.com/sarthaktajane07/Coinzilla-clone" className="text-sm text-blue-800 hover:underline">GitHub</a>
-                        </div>
-                        <p className="text-sm italic mb-1">Frontend Prototype Project</p>
-                        <ul className="list-disc list-inside text-sm text-gray-700 pl-2">
-                            <li>Created a responsive UI prototype inspired by the Coinzilla trading platform.</li>
-                            <li>Designed a dashboard-style layout using HTML, CSS, and JavaScript / React.js.</li>
-                        </ul>
-                    </div>
-
-                </section>
-
-                {/* Strengths */}
+                {/* Education */}
                 <section>
-                    <h2 className="text-lg font-bold uppercase border-b border-gray-300 mb-3">Strengths</h2>
-                    <ul className="list-disc list-inside text-sm text-gray-700 grid grid-cols-2 gap-x-4">
-                        <li>Strong problem-solving ability</li>
-                        <li>Quick learner and adaptable</li>
-                        <li>Good understanding of full-stack workflow</li>
-                        <li>Team collaboration and communication</li>
-                    </ul>
+                    <h2 className="text-sm font-bold uppercase tracking-wide text-[#2b6cb0] border-b border-[#2b6cb0] pb-1 mb-2.5">
+                        Education
+                    </h2>
+                    <div className="flex justify-between items-baseline text-sm">
+                        <p className="font-bold text-gray-900">
+                            ITM Skills University - B.Tech (Information Technology)
+                        </p>
+                        <span className="text-gray-600 flex-shrink-0">2024 - 2028</span>
+                    </div>
                 </section>
 
             </div>
