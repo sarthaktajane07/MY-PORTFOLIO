@@ -26,7 +26,7 @@ const Resume = () => {
                         Sarthak Sunil Tajane
                     </h1>
                     <p className="text-sm font-bold text-gray-900 mb-1">
-                        Full-Stack Development | Software Developer
+                        Full-Stack Development | MERN Stack
                     </p>
                     <p className="text-sm text-gray-600 mb-1">
                         Navi Mumbai, India | +91 9766156152 |{" "}
@@ -76,6 +76,38 @@ const Resume = () => {
                     <div className="mb-4">
                         <div className="flex flex-wrap justify-between items-baseline gap-2 mb-1">
                             <h3 className="text-sm font-bold text-[#2b6cb0]">
+                                TaskFlow – Task &amp; Project Management App
+                            </h3>
+                            <div className="text-sm text-gray-600 flex-shrink-0">
+                                <a
+                                    href="https://github.com/sarthaktajane07/TASKFLOW"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="underline hover:text-[#2b6cb0]"
+                                >
+                                    GitHub
+                                </a>
+                                {" | "}
+                                <a
+                                    href="https://taskflow-ten-umber.vercel.app/login"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="underline hover:text-[#2b6cb0]"
+                                >
+                                    Live Demo
+                                </a>
+                            </div>
+                        </div>
+                        <ul className="list-disc list-outside ml-5 text-sm text-gray-800 space-y-1">
+                            <li>Built a full-stack task management app using React, Node.js, Express, and PostgreSQL where users can sign up, log in, create projects, invite teammates, and move tasks across a drag-and-drop board with comments and activity history.</li>
+                            <li>Added an <strong>Intelligence</strong> page with a daily task planner (suggests what to work on first using priority and due dates), overdue/deadline alerts, project health status (On Track, At Risk, Delayed), and simple progress charts.</li>
+                            <li>Built a <strong>Focus Mode</strong> page with a Pomodoro timer, task checklist, and daily focus tracker; deployed live using Vercel (frontend), Render (backend), and Neon (database).</li>
+                        </ul>
+                    </div>
+
+                    <div className="mb-4">
+                        <div className="flex flex-wrap justify-between items-baseline gap-2 mb-1">
+                            <h3 className="text-sm font-bold text-[#2b6cb0]">
                                 DineFlow - Restaurant Table Management System
                             </h3>
                             <div className="text-sm text-gray-600 flex-shrink-0">
@@ -101,37 +133,6 @@ const Resume = () => {
                         <ul className="list-disc list-outside ml-5 text-sm text-gray-800 space-y-1">
                             <li>Designed and developed a role-based restaurant management system with REST APIs using Node.js and Express.js.</li>
                             <li>Used MongoDB for efficient data storage and built a responsive frontend using React.js.</li>
-                        </ul>
-                    </div>
-
-                    <div className="mb-4">
-                        <div className="flex flex-wrap justify-between items-baseline gap-2 mb-1">
-                            <h3 className="text-sm font-bold text-[#2b6cb0]">
-                                TaskFlow – Team Task &amp; Project Management App
-                            </h3>
-                            <div className="text-sm text-gray-600 flex-shrink-0">
-                                <a
-                                    href="https://github.com/sarthaktajane07/TASKFLOW"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="underline hover:text-[#2b6cb0]"
-                                >
-                                    GitHub
-                                </a>
-                                {" | "}
-                                <a
-                                    href="https://taskflow-ten-umber.vercel.app/login"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="underline hover:text-[#2b6cb0]"
-                                >
-                                    Live Demo
-                                </a>
-                            </div>
-                        </div>
-                        <ul className="list-disc list-outside ml-5 text-sm text-gray-800 space-y-1">
-                            <li>Built a full-stack team task and project management app (React, Vite, Node.js, Express, PostgreSQL, Prisma ORM) with Kanban boards, member invitations, comments, and activity logs.</li>
-                            <li>Implemented JWT + bcrypt authentication, role-based access control, Zod validation, Helmet security headers, and rate limiting with Docker Compose for PostgreSQL.</li>
                         </ul>
                     </div>
 
@@ -173,11 +174,11 @@ const Resume = () => {
                         </div>
                         <div className="flex gap-2">
                             <span className="font-bold text-gray-900 w-32 flex-shrink-0">Technologies:</span>
-                            <span>React.js, Next.js, Node.js, Express.js, FastAPI, MongoDB, MySQL, Firebase, PostgreSQL, Redis, Docker, Git, GitHub</span>
+                            <span>React.js, Next.js, Node.js, Express.js, FastAPI, MongoDB, MySQL, Firebase, PostgreSQL, Redis, Cypress, JMeter, Postman, Git, GitHub</span>
                         </div>
                         <div className="flex gap-2">
                             <span className="font-bold text-gray-900 w-32 flex-shrink-0">Core Subjects:</span>
-                            <span>Data Structures &amp; Algorithms, Operating Systems, DBMS</span>
+                            <span>Data Structures &amp; Algorithms</span>
                         </div>
                     </div>
                 </section>

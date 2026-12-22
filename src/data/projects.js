@@ -1,7 +1,50 @@
 export const projects = [
   {
+    id: 'taskflow',
+    title: 'TaskFlow – Task & Project Management App',
+    description: 'A full-stack task management app using React, Node.js, Express, and PostgreSQL with a drag-and-drop board, comments, activity history, an Intelligence planner page, and Focus Mode with a Pomodoro timer.',
+    longDescription: 'TaskFlow is a full-stack task management application built with React, Node.js, Express, and PostgreSQL where users can sign up, log in, create projects, invite teammates, and move tasks across a drag-and-drop board with comments and activity history. It also includes an Intelligence page with a daily task planner, overdue/deadline alerts, project health status (On Track, At Risk, Delayed), and progress charts, plus a Focus Mode page with a Pomodoro timer, task checklist, and daily focus tracker. Deployed live using Vercel (frontend), Render (backend), and Neon (database).',
+    image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=800&h=600&fit=crop',
+    screenshots: [
+      'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=1200&h=800&fit=crop',
+    ],
+    tech: ['React.js', 'Node.js', 'Express.js', 'PostgreSQL', 'Vercel', 'Render', 'Neon'],
+    status: 'In Production',
+    techDetails: [
+      { name: 'Drag-and-Drop Board', description: 'Create projects, invite teammates, move tasks across a drag-and-drop board with comments and activity history.', icon: 'Layout' },
+      { name: 'Intelligence Page', description: 'Daily task planner suggesting priorities by due date, overdue/deadline alerts, project health status (On Track, At Risk, Delayed), and progress charts.', icon: 'Activity' },
+      { name: 'Focus Mode & Deployment', description: 'Pomodoro timer, task checklist, and daily focus tracker; deployed live on Vercel (frontend), Render (backend), and Neon (PostgreSQL).', icon: 'Server' },
+    ],
+    architecture: {
+      client: 'React Frontend (Vercel)',
+      backend: 'Node.js / Express (Render)',
+      database: 'PostgreSQL (Neon)',
+    },
+    github: 'https://github.com/sarthaktajane07/TASKFLOW',
+    live: 'https://taskflow-ten-umber.vercel.app/login',
+    featured: true,
+    category: 'Full Stack Web Platform',
+    duration: 'Project',
+    role: 'Full-Stack Developer',
+    overview: 'TaskFlow brings collaborative project boards, smart daily planning (Intelligence), and distraction-free execution (Focus Mode) into a single live full-stack platform.',
+    problem: 'Teams and individuals often juggle separate apps for Kanban task tracking, deciding what to prioritize next, and staying focused with timers.',
+    solution: 'Built a unified app with drag-and-drop boards, an Intelligence planner (priority/due-date suggestions, alerts, project health, progress charts), and a Focus Mode Pomodoro tracker deployed on Vercel, Render, and Neon.',
+    challenges: [
+      'Synchronizing drag-and-drop board state cleanly with PostgreSQL while recording activity history and comments.',
+      'Calculating accurate project health statuses (On Track, At Risk, Delayed) and daily planner priorities from due dates.',
+    ],
+    technicalDecisions: [
+      'Separated deployment across Vercel (frontend), Render (backend API), and Neon (managed PostgreSQL) for smooth full-stack hosting.',
+      'Designed Intelligence and Focus Mode views alongside the core board so planning and execution stay connected.',
+    ],
+    results: [
+      { metric: 'Deployment', value: 'Vercel + Render + Neon' },
+      { metric: 'Key Views', value: 'Board, Intelligence, Focus Mode' },
+    ],
+  },
+  {
     id: 'dineflow',
-    title: 'DineFlow — Restaurant Table Management System',
+    title: 'DineFlow - Restaurant Table Management System',
     description: 'Designed and developed a role-based restaurant management system with REST APIs using Node.js and Express.js, MongoDB for data storage, and a responsive React.js frontend.',
     longDescription: 'DineFlow is a role-based restaurant management system designed to streamline table reservations and order management. It features REST APIs built with Node.js and Express.js, MongoDB for efficient data storage, and a responsive frontend using React.js.',
     image: 'https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800&h=600&fit=crop',
@@ -41,49 +84,6 @@ export const projects = [
     results: [
       { metric: 'Architecture', value: 'MERN Stack' },
       { metric: 'Access Control', value: 'RBAC Middleware' },
-    ],
-  },
-  {
-    id: 'taskflow',
-    title: 'TaskFlow – Team Task & Project Management App',
-    description: 'A full-stack team task and project management app (mini Jira/Trello) where users register, create projects, invite teammates, and move tasks across a Kanban board with comments and activity logs.',
-    longDescription: 'TaskFlow is a full-stack team task and project management application built with React, Vite, Node.js, Express, PostgreSQL, and Prisma ORM. Users can register and authenticate with JWT + bcrypt, create projects with role-based access (ADMIN/members), invite teammates by email, manage tasks across a Kanban board, filter/search/paginate tasks, add comments, and track activity logs.',
-    image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=800&h=600&fit=crop',
-    screenshots: [
-      'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=1200&h=800&fit=crop',
-    ],
-    tech: ['React.js', 'Node.js', 'Express.js', 'PostgreSQL', 'Prisma', 'Docker', 'JWT'],
-    status: 'Completed',
-    techDetails: [
-      { name: 'React + Vite Frontend', description: 'Kanban board UI built with React, Vite, React Router, and Axios.', icon: 'Layout' },
-      { name: 'Express REST API', description: 'JWT + bcrypt authentication, Zod validation, Helmet security headers, and rate limiting.', icon: 'Server' },
-      { name: 'PostgreSQL & Prisma ORM', description: 'Relational schema for users, projects, memberships, tasks, comments, and activity logs.', icon: 'Database' },
-    ],
-    architecture: {
-      client: 'React + Vite Client',
-      backend: 'Node.js / Express API',
-      database: 'PostgreSQL (Prisma)',
-    },
-    github: 'https://github.com/sarthaktajane07/TASKFLOW',
-    live: 'https://taskflow-ten-umber.vercel.app/login',
-    featured: true,
-    category: 'Full Stack Web Platform',
-    duration: 'Project',
-    role: 'Full-Stack Developer',
-    overview: 'TaskFlow enables teams to organize work in shared projects, assign tasks across a Kanban board, collaborate through comments, and maintain an audit trail of task updates.',
-    problem: 'Small teams need a structured, role-aware way to coordinate projects, invite members, and track task changes without heavy enterprise tooling.',
-    solution: 'Built a full-stack Kanban platform with Express REST APIs, Zod request validation, JWT + bcrypt auth, Helmet + rate limiting, and PostgreSQL managed via Prisma and Docker Compose.',
-    challenges: [
-      'Enforcing role-based permissions so only project admins can invite members or delete tasks.',
-      'Tracking task change history and comments cleanly alongside search, filtering, and pagination.',
-    ],
-    technicalDecisions: [
-      'Used Prisma ORM with PostgreSQL and Docker Compose for reproducible local database setup.',
-      'Secured API endpoints with JWT + bcrypt authentication, Zod validation, Helmet, and rate limiting.',
-    ],
-    results: [
-      { metric: 'Database', value: 'PostgreSQL + Prisma' },
-      { metric: 'Security', value: 'JWT, Zod & Helmet' },
     ],
   },
   {

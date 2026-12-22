@@ -16,7 +16,7 @@ export const Footer = () => {
             <a href="https://www.linkedin.com/in/sarthak-tajane-a3a05a312/" target="_blank" rel="noopener noreferrer" className="hover:text-[#0C8C7E] transition-colors">
               LinkedIn
             </a>
-            <a href="mailto:sarthaktajane@example.com" className="hover:text-[#0C8C7E] transition-colors">
+            <a href="mailto:sarthaktajane07@gmail.com" className="hover:text-[#0C8C7E] transition-colors">
               Email
             </a>
           </div>

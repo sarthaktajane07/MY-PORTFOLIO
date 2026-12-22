@@ -19,12 +19,12 @@ export const SkillsSection = () => {
       skills: ["MongoDB", "MySQL", "Firebase", "PostgreSQL", "Redis"]
     },
     {
-      title: "Tools & DevOps",
-      skills: ["Docker", "Git", "GitHub"]
+      title: "Tools & Testing",
+      skills: ["Cypress", "JMeter", "Postman", "Git", "GitHub"]
     },
     {
       title: "Core Subjects",
-      skills: ["Data Structures & Algorithms", "Operating Systems", "DBMS"]
+      skills: ["Data Structures & Algorithms"]
     }
   ];
 

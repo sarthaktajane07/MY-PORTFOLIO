@@ -3,7 +3,7 @@ import { Mail, Linkedin, Github, Download, ArrowRight, Check, Copy } from 'lucid
 
 export const ContactSection = () => {
   const [copied, setCopied] = useState(false);
-  const email = "sarthaktajane@example.com";
+  const email = "sarthaktajane07@gmail.com";
 
   const handleCopyEmail = (e) => {
     e.preventDefault();

@@ -14,10 +14,10 @@ export const ResumeSection = () => {
             </span>
             <h2 className="text-3xl font-bold text-[#12181F]">Resume & Qualifications</h2>
             <p className="text-base font-semibold text-[#0C8C7E]">
-              "Bridging the gap between algorithms and applied AI."
+              "Full-Stack Development | MERN Stack"
             </p>
             <p className="text-sm text-[#5B6573] leading-relaxed">
-              Aspiring Full-Stack Developer and AI Engineer. I combine a strong foundation in Data Structures and Algorithms with applied experience building RAG pipelines, REST APIs, and responsive frontends.
+              Motivated Information Technology student and aspiring Full-Stack Web Developer with hands-on experience building responsive user interfaces, REST APIs, and database-driven web applications using the MERN stack.
             </p>
             
             <div className="flex flex-wrap gap-3 pt-2">
@@ -65,10 +65,10 @@ export const ResumeSection = () => {
                 <div className="space-y-2">
                   <div className="flex items-center gap-2">
                     <Brain className="w-4 h-4 text-[#0C8C7E]" />
-                    <span className="text-sm font-bold text-[#12181F]">AI & MLOps</span>
+                    <span className="text-sm font-bold text-[#12181F]">Databases &amp; Caching</span>
                   </div>
                   <p className="text-xs text-[#5B6573] leading-relaxed">
-                    Python, FastAPI, RAG Pipelines, Vector DBs (Qdrant), LLM APIs, and Docker containerization.
+                    MongoDB, MySQL, Firebase, PostgreSQL, and Redis for reliable data storage and performance.
                   </p>
                 </div>
 
@@ -78,17 +78,17 @@ export const ResumeSection = () => {
                     <span className="text-sm font-bold text-[#12181F]">Core Fundamentals</span>
                   </div>
                   <p className="text-xs text-[#5B6573] leading-relaxed">
-                    Strong grasp of Data Structures, Algorithms (C++, Java), Operating Systems, and DBMS.
+                    Strong foundation in Data Structures &amp; Algorithms across C++, Python, Java, JavaScript, and TypeScript.
                   </p>
                 </div>
 
                 <div className="space-y-2">
                   <div className="flex items-center gap-2">
                     <Cpu className="w-4 h-4 text-[#0C8C7E]" />
-                    <span className="text-sm font-bold text-[#12181F]">Architecture & DevOps</span>
+                    <span className="text-sm font-bold text-[#12181F]">Testing &amp; Tools</span>
                   </div>
                   <p className="text-xs text-[#5B6573] leading-relaxed">
-                    Git version control, CI/CD pipelines, Docker deployments, and modular system design.
+                    Cypress, JMeter, Postman, Git, and GitHub for API verification, testing, and version control.
                   </p>
                 </div>
               </div>
